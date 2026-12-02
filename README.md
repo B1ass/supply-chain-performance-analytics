@@ -98,23 +98,27 @@ Examines shipping costs, transportation efficiency, manufacturing lead time, def
 
 #### 1. Supply Chain Performance Overview
 
-<img width="800" alt="Supply Chain Performance Overview" src="INSERT_IMAGE_URL_HERE" />
+<img width="747" height="746" alt="chain_supply_1" src="https://github.com/user-attachments/assets/0d1a1dca-ffcc-4a93-ac72-d407fb5e87a6" />
+
 
 #### 2. Product & Inventory Performance
 
-<img width="800" alt="Product & Inventory Performance" src="INSERT_IMAGE_URL_HERE" />
+<img width="677" height="787" alt="chain_supply_2" src="https://github.com/user-attachments/assets/88aa77f6-8d53-4456-b254-4e696e9293ee" />
+
 
 #### 3. Supplier Performance & Procurement Analytics
 
-<img width="800" alt="Supplier Performance & Procurement Analytics" src="INSERT_IMAGE_URL_HERE" />
+<img width="671" height="786" alt="chain_supply_3" src="https://github.com/user-attachments/assets/d15940c2-ac21-4d4a-9701-98b40c6da4e7" />
+
 
 #### 4. Logistics & Quality Performance
 
-<img width="800" alt="Logistics & Quality Performance" src="INSERT_IMAGE_URL_HERE" />
+<img width="746" height="802" alt="chain_supply_4" src="https://github.com/user-attachments/assets/3e3115d2-7d83-4256-baae-34943c87bef3" />
+
 
 ### Interactive Dashboard
 
-[View Looker Studio Dashboard](INSERT_LOOKER_STUDIO_URL_HERE)
+[View Looker Studio Dashboard](https://datastudio.google.com/reporting/dcef7121-8b33-4bbf-a8e8-ee38bc83420b)
 
 ## 🔮 Future Improvements
 
