@@ -59,12 +59,12 @@ The dataset is used for exploratory data analysis, business performance evaluati
 
 ## 🔍 Key Business Questions
 
-- Which product categories generate the highest revenue and sales volume?
-- How does inventory availability relate to product sales?
-- Which suppliers have the longest lead times?
-- Which transportation modes have higher shipping costs?
-- How does manufacturing lead time relate to product defect rates?
-- How do inspection outcomes differ across transportation modes?
+- Which product types generate the highest revenue and sales volume?
+- How do stock levels and product availability differ across product types?
+- Which suppliers have longer lead times?
+- How do shipping costs and shipping times compare across carriers and transportation modes?
+- Which product types or suppliers show higher defect rates?
+- Are there patterns between operational costs, lead times, and product performance?
 
 ## 📊 Dashboard
 
